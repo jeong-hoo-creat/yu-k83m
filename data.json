@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:45+09:00",
+ "updated": "2026-12-02T08:13+09:00",
  "notices": [
   {
    "id": 201,
@@ -524,18 +524,6 @@
    "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
    "url": "https://join.yu.ac.kr/front_new/?g_page=job&m_page=job01&act=job.comp.view&idx=64080",
    "source": "어울림",
-   "auto": true,
-   "from": "2026-11-13"
-  },
-  {
-   "id": 66,
-   "cat": "학사",
-   "title": "14 [국민대학교] 2026학년도 겨울 계절학기 학점교류 안내(2026.11.13.(금) 17:00)",
-   "posted": "2026-11-12",
-   "deadline": "2026-11-10",
-   "body": "학사안내에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
-   "url": "https://www.yu.ac.kr/main/bachelor/bachelor-guide.do?mode=view&articleNo=232458614",
-   "source": "학사안내",
    "auto": true,
    "from": "2026-11-13"
   },
@@ -1119,17 +1107,6 @@
    "deadline": "",
    "body": "경영학과 공지에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
    "url": "https://www.yu.ac.kr/biz/board/notice.do?mode=view&articleNo=231963851",
-   "source": "경영학과 공지",
-   "auto": true
-  },
-  {
-   "id": 64,
-   "cat": "경영학과",
-   "title": "[공지] 제2회 SW중심대학 융합그룹 경진대회 운영방식 변경 안내",
-   "posted": "2026-10-02",
-   "deadline": "",
-   "body": "경영학과 공지에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
-   "url": "https://www.yu.ac.kr/biz/board/notice.do?mode=view&articleNo=231907536",
    "source": "경영학과 공지",
    "auto": true
   },
