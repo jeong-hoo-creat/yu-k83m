@@ -1,6 +1,101 @@
 {
- "updated": "2026-12-09T07:29+09:00",
+ "updated": "2026-12-09T20:16+09:00",
  "notices": [
+  {
+   "id": 241,
+   "cat": "취업",
+   "title": "2026 동계방학 6시그마(GB+BB Master) 통합과정 품질교육 접수대기중 교육기간 2026.12.21 ~ 2026.12.30 접수기간 2026.12.10 ~ 2026.12.16",
+   "posted": "2026-12-09",
+   "deadline": "2026-12-30",
+   "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://join.yu.ac.kr/front_new/?g_page=program&m_page=program01&act=view.new&P_IDX=2661",
+   "source": "어울림",
+   "auto": true,
+   "from": "2026-12-21"
+  },
+  {
+   "id": 242,
+   "cat": "취업",
+   "title": "2026 동계방학 대기업 및 공기업 직무적성검사 통합특강 진행중 교육기간 2027.01.04 ~ 2027.01.08 접수기간 2026.12.09 ~ 2026.12.16 모집인원 9명 / 150명",
+   "posted": "2026-12-09",
+   "deadline": "2027-01-08",
+   "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://join.yu.ac.kr/front_new/?g_page=program&m_page=program01&act=view.new&P_IDX=2662",
+   "source": "어울림",
+   "auto": true,
+   "from": "2027-01-04"
+  },
+  {
+   "id": 243,
+   "cat": "취업",
+   "title": "2026학년도 동계방학 국가공인 AI 자격증 AICE Associate 집중교육 참여자 모집 (30명) 진행중 교육기간 2027.01.04 ~ 2027.01.13 접수기간 2026.12.09 ~ 2026.12.16 모집인원 6명 / 30명",
+   "posted": "2026-12-09",
+   "deadline": "2027-01-13",
+   "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://join.yu.ac.kr/front_new/?g_page=program&m_page=program01&act=view.new&P_IDX=2666",
+   "source": "어울림",
+   "auto": true,
+   "from": "2027-01-04"
+  },
+  {
+   "id": 244,
+   "cat": "취업",
+   "title": "2026 경북 청년 해외인턴 지원사업 상시모집 교내추천 무관 (미국)경상북도 청년 해외인턴 ~12.31(목)",
+   "posted": "2026-12-09",
+   "deadline": "",
+   "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://join.yu.ac.kr/front_new/?g_page=job&m_page=job02&act=job.comp.view&idx=63803",
+   "source": "어울림",
+   "auto": true
+  },
+  {
+   "id": 245,
+   "cat": "취업",
+   "title": "존슨앤드존슨 2026-11-13~2026-12-31",
+   "posted": "2026-12-09",
+   "deadline": "2026-12-31",
+   "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://join.yu.ac.kr/front_new/?g_page=job&m_page=job01&act=job.comp.view&idx=64078",
+   "source": "어울림",
+   "auto": true,
+   "from": "2026-11-13"
+  },
+  {
+   "id": 246,
+   "cat": "취업",
+   "title": "(주) 대유 2026-11-09~2026-12-09",
+   "posted": "2026-12-09",
+   "deadline": "2026-12-09",
+   "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://join.yu.ac.kr/front_new/?g_page=job&m_page=job01&act=job.comp.view&idx=64061",
+   "source": "어울림",
+   "auto": true,
+   "from": "2026-11-09"
+  },
+  {
+   "id": 247,
+   "cat": "취업",
+   "title": "(주)디버스 2026-11-06~2027-02-28",
+   "posted": "2026-12-09",
+   "deadline": "2027-02-28",
+   "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://join.yu.ac.kr/front_new/?g_page=job&m_page=job01&act=job.comp.view&idx=64026",
+   "source": "어울림",
+   "auto": true,
+   "from": "2026-11-06"
+  },
+  {
+   "id": 248,
+   "cat": "취업",
+   "title": "한영산업 2026-11-02~2026-12-31",
+   "posted": "2026-12-09",
+   "deadline": "2026-12-31",
+   "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://join.yu.ac.kr/front_new/?g_page=job&m_page=job01&act=job.comp.view&idx=63988",
+   "source": "어울림",
+   "auto": true,
+   "from": "2026-11-02"
+  },
   {
    "id": 230,
    "cat": "경영학과",
