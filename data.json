@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-16T13:30+09:00",
+ "updated": "2026-12-17T04:36+09:00",
  "notices": [
+  {
+   "id": 346,
+   "cat": "취업",
+   "title": "속초문화관광재단 2026-12-15~2026-12-27",
+   "posted": "2026-12-17",
+   "deadline": "2026-12-27",
+   "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://join.yu.ac.kr/front_new/?g_page=job&m_page=job01&act=job.comp.view&idx=64111",
+   "source": "어울림",
+   "auto": true,
+   "from": "2026-12-15"
+  },
+  {
+   "id": 347,
+   "cat": "취업",
+   "title": "서원대학교 2026-12-14~2026-12-20",
+   "posted": "2026-12-17",
+   "deadline": "2026-12-20",
+   "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://join.yu.ac.kr/front_new/?g_page=job&m_page=job01&act=job.comp.view&idx=64110",
+   "source": "어울림",
+   "auto": true,
+   "from": "2026-12-14"
+  },
+  {
+   "id": 348,
+   "cat": "취업",
+   "title": "앤마들린 2026-12-16~2026-12-29",
+   "posted": "2026-12-17",
+   "deadline": "2026-12-29",
+   "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://join.yu.ac.kr/front_new/?g_page=job&m_page=job01&act=job.comp.view&idx=64108",
+   "source": "어울림",
+   "auto": true,
+   "from": "2026-12-16"
+  },
   {
    "id": 330,
    "cat": "취업",
@@ -217,7 +253,7 @@
   {
    "id": 242,
    "cat": "취업",
-   "title": "2026 동계방학 대기업 및 공기업 직무적성검사 통합특강 진행중 교육기간 2027.01.04 ~ 2027.01.08 접수기간 2026.12.09 ~ 2026.12.21 모집인원 76명 / 150명",
+   "title": "2026 동계방학 대기업 및 공기업 직무적성검사 통합특강 진행중 교육기간 2027.01.04 ~ 2027.01.08 접수기간 2026.12.09 ~ 2026.12.21 모집인원 94명 / 150명",
    "posted": "2026-12-09",
    "deadline": "2027-01-08",
    "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
@@ -542,18 +578,6 @@
    "auto": true
   },
   {
-   "id": 121,
-   "cat": "비교과",
-   "title": "ESG혁신센터",
-   "posted": "2026-11-15",
-   "deadline": "2026-11-25",
-   "body": "유토피아에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
-   "url": "https://yutopia.yu.ac.kr/ko/program/all/view/21149",
-   "source": "유토피아",
-   "auto": true,
-   "from": "2026-11-25"
-  },
-  {
    "id": 127,
    "cat": "비교과",
    "title": "사회공헌단",
@@ -611,18 +635,6 @@
    "auto": true
   },
   {
-   "id": 105,
-   "cat": "비교과",
-   "title": "566 HITS",
-   "posted": "2026-11-13",
-   "deadline": "2026-11-25",
-   "body": "유토피아에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
-   "url": "https://yutopia.yu.ac.kr/ko/program/all/view/21116",
-   "source": "유토피아",
-   "auto": true,
-   "from": "2026-11-25"
-  },
-  {
    "id": 106,
    "cat": "취업",
    "title": "(주)덕우실업 교내추천 신입 해외영업 ~11.20(금)",
@@ -677,18 +689,6 @@
    "source": "어울림",
    "auto": true,
    "from": "2026-11-11"
-  },
-  {
-   "id": 113,
-   "cat": "취업",
-   "title": "데일리앤코 2026-11-13~2026-11-25",
-   "posted": "2026-11-13",
-   "deadline": "2026-11-25",
-   "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
-   "url": "https://join.yu.ac.kr/front_new/?g_page=job&m_page=job01&act=job.comp.view&idx=64080",
-   "source": "어울림",
-   "auto": true,
-   "from": "2026-11-13"
   },
   {
    "id": 74,
@@ -857,17 +857,6 @@
    "url": "https://www.yu.ac.kr/biz/board/notice.do?mode=view&articleNo=232289228",
    "source": "경영학과 공지",
    "auto": true
-  },
-  {
-   "id": 31,
-   "cat": "비교과",
-   "title": "제9회 독일유럽 영상포럼: 뮤헨 옥토버페스트",
-   "posted": "2026-10-27",
-   "deadline": "2026-11-25",
-   "body": "유토피아 비교과 프로그램. 운영기관 인문대학. 신청기간 10.27~11.25. 운영 11월 25일 18:00~19:00. 신청 현황 18/20명(11월 11일 밤 기준). 신청은 유토피아에서.",
-   "url": "https://yutopia.yu.ac.kr/ko/program/all/view/21112",
-   "source": "유토피아",
-   "from": "2026-11-25"
   },
   {
    "id": 61,
