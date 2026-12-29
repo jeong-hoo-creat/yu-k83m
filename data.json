@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:17+09:00",
+ "updated": "2026-12-29T12:57+09:00",
  "notices": [
   {
    "id": 527,
@@ -11,6 +11,40 @@
    "url": "https://www.yu.ac.kr/main/bachelor/bachelor-guide.do?mode=view&articleNo=233141079",
    "source": "학사안내",
    "auto": true
+  },
+  {
+   "id": 532,
+   "cat": "학사",
+   "title": "16 2027학년도 전부(과) 신청 안내",
+   "posted": "2026-12-29",
+   "deadline": "2026-12-29",
+   "body": "학사안내에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://www.yu.ac.kr/main/bachelor/bachelor-guide.do?mode=view&articleNo=233155356",
+   "source": "학사안내",
+   "auto": true
+  },
+  {
+   "id": 541,
+   "cat": "취업",
+   "title": "(주)신성이엔지 교내추천 신입 공사관리담당,클린룸설계담당,공사현장안전관리자 ~01.11(월)",
+   "posted": "2026-12-29",
+   "deadline": "",
+   "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://join.yu.ac.kr/front_new/?g_page=job&m_page=job02&act=job.comp.view&idx=64163",
+   "source": "어울림",
+   "auto": true
+  },
+  {
+   "id": 542,
+   "cat": "취업",
+   "title": "일동제약그룹 2026-12-24~2027-01-04",
+   "posted": "2026-12-29",
+   "deadline": "2027-01-04",
+   "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://join.yu.ac.kr/front_new/?g_page=job&m_page=job01&act=job.comp.view&idx=64164",
+   "source": "어울림",
+   "auto": true,
+   "from": "2026-12-24"
   },
   {
    "id": 503,
