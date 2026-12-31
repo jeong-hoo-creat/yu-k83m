@@ -1,10 +1,135 @@
 {
- "updated": "2026-12-31T10:52+09:00",
+ "updated": "2027-01-01T02:27+09:00",
  "notices": [
+  {
+   "id": 607,
+   "cat": "학사",
+   "title": "13 2027학년도 1학기 예비수강신청(수강꾸러미) 실시 안내",
+   "posted": "2027-01-01",
+   "deadline": "2026-12-23",
+   "body": "학사안내에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://www.yu.ac.kr/main/bachelor/bachelor-guide.do?mode=view&articleNo=233069664",
+   "source": "학사안내",
+   "auto": true
+  },
+  {
+   "id": 608,
+   "cat": "학사",
+   "title": "12 2027학년도 1학기 소멸과목 및 성적불량과목 포기 신청 안내",
+   "posted": "2027-01-01",
+   "deadline": "2026-12-23",
+   "body": "학사안내에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://www.yu.ac.kr/main/bachelor/bachelor-guide.do?mode=view&articleNo=233069695",
+   "source": "학사안내",
+   "auto": true
+  },
+  {
+   "id": 609,
+   "cat": "학사",
+   "title": "11 2027학년도 1학기 휴학, 복학 신청 안내",
+   "posted": "2027-01-01",
+   "deadline": "2026-12-15",
+   "body": "학사안내에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://www.yu.ac.kr/main/bachelor/bachelor-guide.do?mode=view&articleNo=232955350",
+   "source": "학사안내",
+   "auto": true
+  },
+  {
+   "id": 610,
+   "cat": "학사",
+   "title": "10 [대학혁신지원사업] 2027학년도 1학기 도전학기제 신청자 모집 안내",
+   "posted": "2027-01-01",
+   "deadline": "2026-12-31",
+   "body": "학사안내에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://www.yu.ac.kr/main/bachelor/bachelor-guide.do?mode=view&articleNo=233184121",
+   "source": "학사안내",
+   "auto": true
+  },
+  {
+   "id": 611,
+   "cat": "학사",
+   "title": "9 2027학년도 1학기 재입학 지원 안내",
+   "posted": "2027-01-01",
+   "deadline": "2026-12-15",
+   "body": "학사안내에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://www.yu.ac.kr/main/bachelor/bachelor-guide.do?mode=view&articleNo=232955354",
+   "source": "학사안내",
+   "auto": true
+  },
+  {
+   "id": 614,
+   "cat": "취업",
+   "title": "대한경제신문 교내추천 신입 신입기자 ~01.15(금)",
+   "posted": "2027-01-01",
+   "deadline": "",
+   "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://join.yu.ac.kr/front_new/?g_page=job&m_page=job02&act=job.comp.view&idx=64188",
+   "source": "어울림",
+   "auto": true
+  },
+  {
+   "id": 615,
+   "cat": "취업",
+   "title": "DYETEC연구원 교내추천 신입 연구 / 기술 / 행정 ~01.07(목)",
+   "posted": "2027-01-01",
+   "deadline": "",
+   "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://join.yu.ac.kr/front_new/?g_page=job&m_page=job02&act=job.comp.view&idx=64187",
+   "source": "어울림",
+   "auto": true
+  },
+  {
+   "id": 616,
+   "cat": "취업",
+   "title": "경신전선 2026-12-31~2027-01-13",
+   "posted": "2027-01-01",
+   "deadline": "2027-01-13",
+   "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://join.yu.ac.kr/front_new/?g_page=job&m_page=job01&act=job.comp.view&idx=64192",
+   "source": "어울림",
+   "auto": true,
+   "from": "2026-12-31"
+  },
+  {
+   "id": 617,
+   "cat": "취업",
+   "title": "삼천리 2026-12-23~2027-01-05",
+   "posted": "2027-01-01",
+   "deadline": "2027-01-05",
+   "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://join.yu.ac.kr/front_new/?g_page=job&m_page=job01&act=job.comp.view&idx=64191",
+   "source": "어울림",
+   "auto": true,
+   "from": "2026-12-23"
+  },
+  {
+   "id": 618,
+   "cat": "취업",
+   "title": "한일시멘트 2026-12-30~2027-01-10",
+   "posted": "2027-01-01",
+   "deadline": "2027-01-10",
+   "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://join.yu.ac.kr/front_new/?g_page=job&m_page=job01&act=job.comp.view&idx=64190",
+   "source": "어울림",
+   "auto": true,
+   "from": "2026-12-30"
+  },
+  {
+   "id": 619,
+   "cat": "취업",
+   "title": "SK하이닉스 2026-12-21~2027-01-08",
+   "posted": "2027-01-01",
+   "deadline": "2027-01-08",
+   "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://join.yu.ac.kr/front_new/?g_page=job&m_page=job01&act=job.comp.view&idx=64189",
+   "source": "어울림",
+   "auto": true,
+   "from": "2026-12-21"
+  },
   {
    "id": 579,
    "cat": "학사",
-   "title": "17 2027학년도 1학기 마이크로전공 신청 안내",
+   "title": "8 2027학년도 1학기 마이크로전공 신청 안내",
    "posted": "2026-12-31",
    "deadline": "2026-12-30",
    "body": "학사안내에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
@@ -15,7 +140,7 @@
   {
    "id": 587,
    "cat": "취업",
-   "title": "[채용연계] 2027 반도체 윈터 아카데미 진행중 교육기간 2027.01.04 ~ 2027.01.13 접수기간 2026.12.21 ~ 2027.01.03 모집인원 60명 / 100명",
+   "title": "[채용연계] 2027 반도체 윈터 아카데미 진행중 교육기간 2027.01.04 ~ 2027.01.13 접수기간 2026.12.21 ~ 2027.01.03 모집인원 68명 / 100명",
    "posted": "2026-12-31",
    "deadline": "2027-01-13",
    "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
@@ -67,6 +192,28 @@
    "body": "어울림에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
    "url": "https://join.yu.ac.kr/front_new/?g_page=job&m_page=job02&act=job.comp.view&idx=64184",
    "source": "어울림",
+   "auto": true
+  },
+  {
+   "id": 605,
+   "cat": "경영학과",
+   "title": "2027학년도 1학기 마이크로전공 신청 안내",
+   "posted": "2026-12-31",
+   "deadline": "",
+   "body": "경영학과 공지에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://www.yu.ac.kr/biz/board/notice.do?mode=view&articleNo=233184175",
+   "source": "경영학과 공지",
+   "auto": true
+  },
+  {
+   "id": 606,
+   "cat": "경영학과",
+   "title": "2027학년도 전부(과) 신청 안내",
+   "posted": "2026-12-31",
+   "deadline": "",
+   "body": "경영학과 공지에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
+   "url": "https://www.yu.ac.kr/biz/board/notice.do?mode=view&articleNo=233184174",
+   "source": "경영학과 공지",
    "auto": true
   },
   {
@@ -164,7 +311,7 @@
   {
    "id": 527,
    "cat": "학사",
-   "title": "14 2027학년도 1학기 부·복수전공 신청 안내",
+   "title": "5 2027학년도 1학기 부·복수전공 신청 안내",
    "posted": "2026-12-29",
    "deadline": "2026-12-28",
    "body": "학사안내에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
@@ -175,7 +322,7 @@
   {
    "id": 532,
    "cat": "학사",
-   "title": "16 2027학년도 전부(과) 신청 안내",
+   "title": "7 2027학년도 전부(과) 신청 안내",
    "posted": "2026-12-29",
    "deadline": "2026-12-29",
    "body": "학사안내에 새로 올라온 글이에요. 자세한 내용은 원문을 확인하세요.",
